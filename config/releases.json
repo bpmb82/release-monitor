@@ -20,8 +20,8 @@
         "retry_count": 0
     },
     "Homeassistant": {
-        "last_tag": "2026.12.1",
-        "retry_count": 0
+        "last_tag": "2026.12.2",
+        "retry_count": 1
     },
     "Mosquitto": {
         "last_tag": "v2.1.4",
