@@ -8,8 +8,8 @@
         "retry_count": 0
     },
     "Radarr": {
-        "last_tag": "v7.0.3.10918",
-        "retry_count": 0
+        "last_tag": "v7.1.2.11103",
+        "retry_count": 1
     },
     "Bazarr": {
         "last_tag": "v1.6.3",
@@ -20,7 +20,7 @@
         "retry_count": 0
     },
     "Homeassistant": {
-        "last_tag": "2026.12.2",
+        "last_tag": "2026.12.3",
         "retry_count": 0
     },
     "Mosquitto": {
