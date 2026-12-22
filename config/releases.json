@@ -9,7 +9,7 @@
     },
     "Radarr": {
         "last_tag": "v7.1.2.11103",
-        "retry_count": 1
+        "retry_count": 2
     },
     "Bazarr": {
         "last_tag": "v1.6.3",
